@@ -1,0 +1,9 @@
+{
+  "comment": "Edit this file before running rewrite_paths.ps1. Paths are exact strings; add a trailing backslash when needed to avoid matching longer names (e.g. D:\\data\\ instead of D:\\data). Script auto-handles / and \\\\ variants, case-insensitively.",
+  "map": [
+    { "old": "C:\\Users\\tonglu", "new": "C:\\Users\\ASUS" },
+    { "old": "D:\\A学习工作", "new": "E:\\A学习工作" },
+    { "old": "D:\\ObsidianDataBase", "new": "E:\\ObsidianDataBase" },
+    { "old": "D:\\data\\", "new": "E:\\data\\" }
+  ]
+}
