@@ -19,16 +19,7 @@ Claude Code skill:为生信分析项目的主流程脚本生成**核心命令速
 > `~/.claude/skills/core-commands-cheatsheet/core-commands-cheatsheet/`,skill 静默失效。
 > 复制时务必用 `cp -rT`(GNU coreutils,`--no-target-directory`)。
 
-### 方式一(推荐):直接克隆独立仓库
-
-```bash
-git clone --depth 1 https://github.com/ErickTong/core-commands-cheatsheet.git \
-  ~/.claude/skills/core-commands-cheatsheet
-```
-
-目标目录已存在且非空时 `git clone` 会直接报错拒绝(不会嵌套覆盖),安全。
-
-### 方式二:从 AI-Code-repository 安装
+### 方式一(推荐):从 AI-Code-repository 安装
 
 ```bash
 git clone --depth 1 https://github.com/ErickTong/AI-Code-repository.git /tmp/ai-code-repo
@@ -39,7 +30,7 @@ cp -rT "/tmp/ai-code-repo/ClaudeCode Skills/core-commands-cheatsheet" \
 
 临时克隆放在 `/tmp`,不要整仓克隆进 `~/.claude/skills/`(多层嵌套目录会被扫描器误读)。
 
-### 方式三:.skill 分发包
+### 方式二:.skill 分发包
 
 ```bash
 unzip core-commands-cheatsheet.skill -d ~/.claude/skills/
